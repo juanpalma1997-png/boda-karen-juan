@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karen & Juan — 06 · 02 · 27</title>
+
+  <!-- Miniatura y vista previa para WhatsApp / redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Karen & Juan — Nuestra Boda (06 · 02 · 27)" />
+  <meta property="og:description" content="6 de febrero · 16:00 hs — Parque Cristiano El Sembrador, Máximo Paz. Confirmá tu asistencia y conocé todos los detalles." />
+  <!-- EDITAR ESTA URL CON LA RUTA PÚBLICA HTTPS DE TU IMAGEN DE PORTADA -->
+  <meta property="og:image" content="URL_PUBLICA_DE_TU_IMAGEN_DE_PORTADA.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Karen & Juan — Nuestra Boda (06 · 02 · 27)" />
+  <meta name="twitter:description" content="6 de febrero · 16:00 hs — Parque Cristiano El Sembrador, Máximo Paz." />
+  <meta name="twitter:image" content="URL_PUBLICA_DE_TU_IMAGEN_DE_PORTADA.jpg" />
+
+  <!-- Tipografías elegantes y caligráficas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <style>
+    /* =====================================================================
+       1. TIPOGRAFÍA EYESOME SCRIPT
+       ===================================================================== */
+    @font-face {
+      font-family: 'Eyesome Script';
+      src: url('EyesomeScript.woff2') format('woff2'),
+           url('EyesomeScript.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* =====================================================================
+       2. PALETA DE COLORES (Light Blue Harmony)
+       ===================================================================== */
+    :root {
+      --sky-whisper: #D6E6F2;
+      --powder-blue: #B7CCE3;
+      --dusty-horizon: #87A8C6;
+      --ocean-breeze: #5D7896;
+      --arctic-mist: #E9F1F7;
+      --pearl-ivory: #F6F3EC;
+      --silver-sage: #B9C6BE;
+      --text-main: #3C5066;
+      --text-muted: #5F768E;
+
+      --font-script: 'Eyesome Script', 'Pinyon Script', cursive;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Montserrat', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-serif);
+      color: var(--text-main);
+      background-color: var(--pearl-ivory);
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    /* =====================================================================
+       3. PORTADA EXACTA AL DISEÑO DE REFERENCIA
+       ===================================================================== */
+    .cover {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 640px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #FFFFFF;
+      overflow: hidden;
+      padding: clamp(28px, 5vh, 48px) clamp(20px, 5vw, 56px);
+      z-index: 3;
+    }
+
+    /* FOTO DE PORTADA: imagen-de-portada.jpeg */
+    .cover-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('imagen-de-portada.jpeg');
+      background-size: cover;
+      background-position: center 25%;
+      filter: grayscale(100%) contrast(1.04) brightness(0.84);
+      z-index: 1;
+    }
+
+    .cover-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(233, 241, 247, 0.36) 0%, transparent 52%),
+        linear-gradient(
+          180deg,
+          rgba(67, 82, 98, 0.25) 0%,
+          rgba(54, 69, 86, 0.28) 45%,
+          rgba(38, 51, 66, 0.88) 100%
+        );
+      z-index: 2;
+    }
+
+    .cover-top {
+      position: relative;
+      z-index: 3;
+      text-align: left;
+    }
+
+    .cover-subtitle {
+      font-family: var(--font-sans);
+      font-size: clamp(0.72rem, 2.2vw, 0.85rem);
+      font-weight: 400;
+      letter-spacing: 0.36em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .cover-middle {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin: auto 0;
+      padding-right: clamp(4px, 2vw, 18px);
+    }
+
+    .date-column {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #F6F3EC;
+      text-shadow: 0 2px 14px rgba(28, 39, 52, 0.35);
+    }
+
+    .date-num {
+      font-family: var(--font-serif);
+      font-size: clamp(3.4rem, 11vw, 5rem);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: 0.06em;
+    }
+
+    .date-divider {
+      width: 22px;
+      height: 1px;
+      background: rgba(246, 243, 236, 0.75);
+      margin: 9px 0;
+    }
+
+    .cover-bottom {
+      position: relative;
+      z-index: 3;
+      text-align: left;
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .couple-names {
+      font-family: var(--font-script);
+      font-size: clamp(3.15rem, 12.2vw, 5.8rem);
+      font-weight: 400;
+      line-height: 1.15;
+      white-space: nowrap;
+      color: #FFFFFF;
+      text-shadow: 0 3px 18px rgba(24, 34, 46, 0.35);
+      margin-bottom: 10px;
+    }
+
+    .cover-line {
+      width: 100%;
+      max-width: 340px;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.55);
+      margin-bottom: 12px;
+    }
+
+    .cover-time {
+      font-family: var(--font-sans);
+      font-size: clamp(0.7rem, 2.2vw, 0.82rem);
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* =====================================================================
+       4. FONDO FIJO CON IMAGEN DIRECTA DE PINTEREST
+       ===================================================================== */
+    .fixed-pinterest-bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      background-color: var(--arctic-mist);
+      background-image: url('https://i.pinimg.com/1200x/40/c9/02/40c9027223ed3b4bf43d5e3c664045b3.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* Velo suave translúcido para mantener la legibilidad de todos los textos */
+    .fixed-pinterest-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse 72% 88% at 50% 50%,
+        rgba(246, 243, 236, 0.42) 0%,
+        rgba(233, 241, 247, 0.22) 75%,
+        rgba(214, 230, 242, 0.14) 100%
+      );
+    }
+
+    .invitation-body {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      background: transparent;
+    }
+
+    /* Marco fino continuo */
+    .fine-frame {
+      position: relative;
+      z-index: 2;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+
+    .frame-inner {
+      border: 1px solid rgba(135, 168, 198, 0.45);
+      border-radius: 6px;
+      padding: 46px 24px 60px;
+      position: relative;
+    }
+
+    /* =====================================================================
+       5. ESTILOS DE BLOQUES CONTINUOS
+       ===================================================================== */
+    .flow-block {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 36px 8px;
+      text-align: center;
+    }
+
+    .delicate-ornament {
+      width: 140px;
+      height: 26px;
+      margin: 0 auto 18px;
+      display: block;
+      stroke: var(--dusty-horizon);
+      fill: none;
+    }
+
+    .eyebrow {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--dusty-horizon);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ocean-breeze);
+      margin-bottom: 12px;
+    }
+
+    .script-subtitle {
+      font-family: var(--font-script);
+      font-size: clamp(1.85rem, 5.5vw, 2.35rem);
+      color: var(--dusty-horizon);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .script-accent {
+      font-family: var(--font-script);
+      font-size: 2.4rem;
+      color: var(--ocean-breeze);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    /* Versículos */
+    .verse-text {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.22rem, 3.8vw, 1.44rem);
+      color: var(--ocean-breeze);
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .verse-ref {
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--dusty-horizon);
+    }
+
+    /* Cuenta regresiva */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 420px;
+      margin: 18px auto 0;
+    }
+
+    .count-unit {
+      padding: 14px 6px;
+      background: var(--pearl-ivory);
+      border: 1px solid var(--powder-blue);
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(93, 120, 150, 0.08);
+    }
+
+    .count-number {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 5vw, 2.3rem);
+      font-weight: 500;
+      color: var(--ocean-breeze);
+      line-height: 1.1;
+    }
+
+    .count-label {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--font-sans);
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Ubicación, mapa embebido y botones */
+    .venue-name {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--ocean-breeze);
+      margin-bottom: 4px;
+    }
+
+    .venue-address {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--text-main);
+      margin-bottom: 18px;
+    }
+
+    .map-embed-wrap {
+      width: 100%;
+      height: 240px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--powder-blue);
+      background-color: var(--arctic-mist);
+      box-shadow: 0 6px 18px rgba(93, 120, 150, 0.11);
+      margin-bottom: 20px;
+    }
+
+    .map-embed-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      background-color: var(--ocean-breeze);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      border: 1px solid var(--ocean-breeze);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.28s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--dusty-horizon);
+      border-color: var(--dusty-horizon);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 22px;
+      background: var(--arctic-mist);
+      color: var(--ocean-breeze);
+      border: 1px solid var(--ocean-breeze);
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--ocean-breeze);
+      color: #FFFFFF;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      background-color: var(--ocean-breeze);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border: 1px solid var(--ocean-breeze);
+      border-radius: 999px;
+      transition: all 0.25s ease;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--dusty-horizon);
+      border-color: var(--dusty-horizon);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       6. CRONOGRAMA RESALTADO (MISMO FORMATO DE LÍNEA VERTICAL)
+       ===================================================================== */
+    .timeline-card {
+      margin-top: 18px;
+      padding: 28px 24px;
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--powder-blue);
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(93, 120, 150, 0.13);
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 4px 0;
+      text-align: left;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 14px;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--powder-blue), var(--ocean-breeze), var(--powder-blue));
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 26px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 7px;
+      top: 5px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--ocean-breeze);
+      border: 3px solid var(--sky-whisper);
+      box-shadow: 0 0 0 2px var(--ocean-breeze);
+    }
+
+    .timeline-time {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ocean-breeze);
+      background-color: var(--arctic-mist);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+
+    .timeline-title {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--ocean-breeze);
+      line-height: 1.25;
+    }
+
+    .timeline-desc {
+      font-size: 1.04rem;
+      color: var(--text-main);
+      margin-top: 2px;
+    }
+
+    /* =====================================================================
+       7. CÓDIGO DE VESTIMENTA
+       ===================================================================== */
+    .dresscode-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .dresscode-card {
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--powder-blue);
+      border-radius: 8px;
+      padding: 26px 18px 22px;
+      box-shadow: 0 6px 18px rgba(93, 120, 150, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .dresscode-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--ocean-breeze);
+      margin-bottom: 12px;
+    }
+
+    .dresscode-card p {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      margin-bottom: 18px;
+    }
+
+    .dresscode-card strong {
+      font-weight: 600;
+      color: var(--ocean-breeze);
+    }
+
+    .forbidden-swatches {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .swatch-circle {
+      position: relative;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid rgba(93, 120, 150, 0.35);
+      overflow: hidden;
+    }
+
+    .swatch-circle::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: -15%;
+      width: 130%;
+      height: 1.5px;
+      background-color: #C95B5B;
+      transform: rotate(-38deg);
+    }
+
+    .footwear-box {
+      background-color: rgba(185, 198, 190, 0.36);
+      border: 1px solid var(--silver-sage);
+      border-radius: 8px;
+      padding: 18px 22px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      text-align: center;
+    }
+
+    .footwear-box strong {
+      font-weight: 600;
+      color: var(--ocean-breeze);
+    }
+
+    @media (max-width: 560px) {
+      .dresscode-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =====================================================================
+       8. FORMULARIO RSVP
+       ===================================================================== */
+    .rsvp-deadline {
+      display: inline-block;
+      margin: 4px auto 12px;
+      padding: 11px 22px;
+      border-radius: 8px;
+      background-color: var(--ocean-breeze);
+      border: 1.5px solid var(--powder-blue);
+      box-shadow: 0 6px 16px rgba(93, 120, 150, 0.22);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+    }
+
+    .rsvp-note {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .rsvp-note strong {
+      font-weight: 600;
+      color: var(--ocean-breeze);
+    }
+
+    .rsvp-form {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 4px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group label {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ocean-breeze);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--text-main);
+      background-color: #FFFFFF;
+      border: 1px solid var(--dusty-horizon);
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--ocean-breeze);
+      box-shadow: 0 0 0 3px rgba(135, 168, 198, 0.25);
+    }
+
+    .rsvp-feedback {
+      margin-top: 12px;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ocean-breeze);
+      text-align: center;
+      min-height: 24px;
+    }
+
+    /* =====================================================================
+       9. REGALOS Y CVU
+       ===================================================================== */
+    .gift-box {
+      margin-top: 20px;
+      padding: 24px 20px;
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--powder-blue);
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(93, 120, 150, 0.1);
+    }
+
+    .bank-detail {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      color: var(--text-main);
+      margin-bottom: 9px;
+      word-break: break-all;
+    }
+
+    .physical-gift-note {
+      margin-top: 16px;
+      padding: 18px 18px;
+      background-color: rgba(233, 241, 247, 0.72);
+      border: 1px solid var(--powder-blue);
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      text-align: center;
+    }
+
+    .physical-gift-note strong {
+      font-weight: 600;
+      color: var(--ocean-breeze);
+    }
+
+    /* =====================================================================
+       10. ESPACIO MULTIMEDIA (1 VIDEO + 4 FOTOS)
+       ===================================================================== */
+    .media-video-wrap {
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--powder-blue);
+      background: var(--pearl-ivory);
+      margin: 18px 0 14px;
+      box-shadow: 0 6px 18px rgba(93, 120, 150, 0.12);
+    }
+
+    .media-video-wrap video {
+      width: 100%;
+      display: block;
+      max-height: 420px;
+      object-fit: cover;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .photo-card {
+      aspect-ratio: 4 / 5;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--powder-blue);
+      box-shadow: 0 6px 16px rgba(93, 120, 150, 0.1);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .closing-heart {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--dusty-horizon);
+      animation: gentleBeat 2.8s infinite ease-in-out;
+    }
+
+    @keyframes gentleBeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+
+    /* =====================================================================
+       11. BOTÓN FLOTANTE DE MÚSICA
+       ===================================================================== */
+    .music-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      z-index: 999;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--ocean-breeze);
+      color: #FFFFFF;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 6px 20px rgba(67, 88, 112, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .music-fab:hover {
+      transform: scale(1.06);
+      background: var(--dusty-horizon);
+    }
+
+    .music-fab.playing {
+      animation: softPulse 2.4s infinite ease-in-out;
+    }
+
+    @keyframes softPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(135, 168, 198, 0.55); }
+      50% { box-shadow: 0 0 0 11px rgba(135, 168, 198, 0); }
+    }
+
+    @media (max-width: 480px) {
+      .fine-frame { padding: 16px 10px 44px; }
+      .frame-inner { padding: 34px 14px 48px; }
+      .flow-block { padding: 30px 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FONDO FIJO CON IMAGEN DIRECTA DE PINTEREST -->
+  <div class="fixed-pinterest-bg" aria-hidden="true"></div>
+
+  <!-- =======================================================================
+       AUDIO DE FONDO (EDITAR RUTA DEL ARCHIVO MP3 AQUÍ)
+       ======================================================================= -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="musica-boda.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicToggle" class="music-fab" aria-label="Reproducir o pausar música" title="Música">
+    <svg id="iconPlay" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"></path>
+      <circle cx="6" cy="18" r="3"></circle>
+      <circle cx="18" cy="16" r="3"></circle>
+    </svg>
+    <svg id="iconPause" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+      <rect x="6" y="4" width="4" height="16"></rect>
+      <rect x="14" y="4" width="4" height="16"></rect>
+    </svg>
+  </button>
+
+  <!-- =======================================================================
+       SECCIÓN 1: PORTADA
+       ======================================================================= -->
+  <header class="cover">
+    <div class="cover-bg"></div>
+    <div class="cover-overlay"></div>
+
+    <div class="cover-top">
+      <p class="cover-subtitle">Nuestra Boda</p>
+    </div>
+
+    <div class="cover-middle">
+      <div class="date-column" aria-label="06 de febrero de 2027">
+        <span class="date-num">06</span>
+        <span class="date-divider"></span>
+        <span class="date-num">02</span>
+        <span class="date-divider"></span>
+        <span class="date-num">27</span>
+      </div>
+    </div>
+
+    <div class="cover-bottom">
+      <h1 class="couple-names">Karen &amp; Juan</h1>
+      <div class="cover-line"></div>
+      <p class="cover-time">6 de febrero &middot; 16:00 hs</p>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       CUERPO CONTINUO SOBRE EL FONDO FIJO
+       ======================================================================= -->
+  <main class="invitation-body">
+    <div class="fine-frame">
+      <div class="frame-inner">
+
+        <!-- ===================================================================
+             BLOQUE 2: PRIMER VERSÍCULO (COLOSENSES 3:14 NVI)
+             =================================================================== -->
+        <section class="flow-block" id="versiculo-inicio">
+          <svg class="delicate-ornament" viewBox="0 0 150 28">
+            <line x1="10" y1="14" x2="58" y2="14" stroke-width="0.9" />
+            <line x1="92" y1="14" x2="140" y2="14" stroke-width="0.9" />
+            <path d="M75 8 C71 12, 71 16, 75 20 C79 16, 79 12, 75 8 Z" stroke-width="1" />
+            <path d="M68 14 C64 10, 59 12, 62 16 C64 18, 67 16, 68 14 Z" stroke-width="0.9" />
+            <path d="M82 14 C86 10, 91 12, 88 16 C86 18, 83 16, 82 14 Z" stroke-width="0.9" />
+          </svg>
+
+          <p class="verse-text">
+            “Y sobre todas estas virtudes pónganse el amor, que es el vínculo perfecto.”
+          </p>
+          <p class="verse-ref">Colosenses 3:14 (NVI)</p>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 3: CUENTA REGRESIVA
+             =================================================================== -->
+        <section class="flow-block" id="cuenta-regresiva">
+          <p class="eyebrow">Falta muy poco</p>
+          <h2 class="section-title">Cuenta Regresiva</h2>
+
+          <div class="countdown-grid">
+            <div class="count-unit">
+              <span class="count-number" id="cd-days">00</span>
+              <span class="count-label">Días</span>
+            </div>
+            <div class="count-unit">
+              <span class="count-number" id="cd-hours">00</span>
+              <span class="count-label">Horas</span>
+            </div>
+            <div class="count-unit">
+              <span class="count-number" id="cd-minutes">00</span>
+              <span class="count-label">Min</span>
+            </div>
+            <div class="count-unit">
+              <span class="count-number" id="cd-seconds">00</span>
+              <span class="count-label">Seg</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 4: UBICACIÓN Y MAPA EMBEBIDO
+             =================================================================== -->
+        <section class="flow-block" id="ubicacion">
+          <p class="eyebrow">Ceremonia y Celebración</p>
+          <h2 class="section-title">Ubicación</h2>
+          <p class="venue-name">Parque Cristiano El Sembrador</p>
+          <p class="venue-address">Máximo Paz, Provincia de Buenos Aires</p>
+
+          <!-- EDITAR MAPA EMBEBIDO AQUÍ -->
+          <div class="map-embed-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=Parque%20Cristiano%20El%20Sembrador%20Maximo%20Paz%20Buenos%20Aires&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa de Parque Cristiano El Sembrador en Máximo Paz">
+            </iframe>
+          </div>
+
+          <!-- EDITAR LINK DE GOOGLE MAPS EN EL ATRIBUTO href="" -->
+          <a
+            id="maps-link"
+            href="https://maps.google.com/?q=Parque+Cristiano+El+Sembrador+Maximo+Paz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+          >
+            Cómo llegar en Google Maps
+          </a>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 5: CRONOGRAMA RESALTADO (LÍNEA DE TIEMPO VERTICAL)
+             =================================================================== -->
+        <section class="flow-block" id="cronograma">
+          <p class="eyebrow">Paso a paso</p>
+          <h2 class="section-title">Cronograma</h2>
+
+          <div class="timeline-card">
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-time">16:00 hs</p>
+                <h3 class="timeline-title">Llegada de los invitados</h3>
+                <p class="timeline-desc">Recepción de bienvenida y ubicación para dar inicio a la ceremonia.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-time">Al término de la ceremonia</p>
+                <h3 class="timeline-title">Recepción</h3>
+                <p class="timeline-desc">Compartimos juntos la comida, música y celebración al aire libre.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <p class="timeline-time">20:30 hs</p>
+                <h3 class="timeline-title">Brindis y cierre</h3>
+                <p class="timeline-desc">Palabras finales, brindis juntos y despedida.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 6: CÓDIGO DE VESTIMENTA
+             =================================================================== -->
+        <section class="flow-block" id="vestimenta">
+          <h2 class="section-title">Código de Vestimenta</h2>
+          <p class="script-subtitle">Elegante &middot; Jardín de tarde</p>
+
+          <div class="dresscode-grid">
+            <div class="dresscode-card">
+              <div>
+                <h3>Mujeres</h3>
+                <p>
+                  Les pedimos amablemente <strong>evitar tonos blancos, crema o hueso</strong>, reservados exclusivamente para la novia.
+                </p>
+              </div>
+              <div class="forbidden-swatches" aria-hidden="true">
+                <span class="swatch-circle" style="background-color: #FFFFFF;"></span>
+                <span class="swatch-circle" style="background-color: #F6F3EC;"></span>
+                <span class="swatch-circle" style="background-color: #E6DEC8;"></span>
+              </div>
+            </div>
+
+            <div class="dresscode-card">
+              <div>
+                <h3>Hombres</h3>
+                <p>
+                  Les pedimos amablemente <strong>evitar llevar traje azul</strong>, ya que será el tono distintivo del novio.
+                </p>
+              </div>
+              <div class="forbidden-swatches" aria-hidden="true">
+                <span class="swatch-circle" style="background-color: #263B54;"></span>
+                <span class="swatch-circle" style="background-color: #5D7896;"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footwear-box">
+            <strong>Importante sobre el calzado:</strong> Como la celebración se realizará en un parque, sugerimos elegir <strong>calzado apto para césped</strong> (tacos anchos, plataformas o zapatos bajos cómodos).
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 7: CONFIRMACIÓN DE ASISTENCIA (GOOGLE SHEETS)
+             =================================================================== -->
+        <section class="flow-block" id="rsvp">
+          <p class="eyebrow">Tu presencia es nuestro mejor regalo</p>
+          <h2 class="section-title">Confirmación de Asistencia</h2>
+          <p class="rsvp-deadline">Confirmar asistencia antes del 10 de enero</p>
+          <p class="rsvp-note">
+            <strong>Nota:</strong> El formulario se debe completar <strong>una vez por cada asistente</strong>.
+          </p>
+
+          <form class="rsvp-form" id="rsvpForm">
+            <div class="form-group">
+              <label for="nombre">Nombre y Apellido *</label>
+              <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej. Sofía Martínez" required />
+            </div>
+
+            <div class="form-group">
+              <label for="asistencia">¿Asistirás? *</label>
+              <select id="asistencia" name="asistencia" class="form-control" required>
+                <option value="Sí, confirmo mi asistencia">Sí, confirmo mi asistencia</option>
+                <option value="No podré asistir">No podré asistir</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="restricciones">Restricciones alimentarias</label>
+              <input type="text" id="restricciones" name="restricciones" class="form-control" placeholder="Ninguna / Celíaco / Vegetariano / Alergias..." />
+            </div>
+
+            <div style="text-align: center; margin-top: 8px;">
+              <button type="submit" class="btn-primary" id="submitBtn">Enviar Confirmación</button>
+            </div>
+            <p class="rsvp-feedback" id="rsvpFeedback"></p>
+          </form>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 8: REGALOS Y CVU
+             =================================================================== -->
+        <section class="flow-block" id="regalos">
+          <p class="eyebrow">Un detalle con amor</p>
+          <h2 class="section-title">Regalos</h2>
+          <p>
+            Lo más importante para nosotros es compartir este día con vos. Si además deseas hacernos un obsequio, puedes colaborar con nuestra luna de miel a través de transferencia bancaria:
+          </p>
+
+          <div class="gift-box">
+            <!-- EDITAR ALIAS AQUÍ -->
+            <p class="bank-detail"><strong>Titular:</strong> Juan Gabriel Palma</p>
+            <p class="bank-detail"><strong>Billetera:</strong> Prex</p>
+            <p class="bank-detail"><strong>Alias:</strong> <span id="aliasText">boda.karenyjuan</span></p>
+            <p class="bank-detail"><strong>CVU:</strong> <span id="cvuText">0000013000032425956606</span></p>
+
+            <div style="margin-top: 14px;">
+              <button type="button" class="btn-outline" onclick="copiarCVU()">Copiar CVU</button>
+            </div>
+            <p id="copyFeedback" style="font-size:0.9rem; font-style:italic; color:var(--ocean-breeze); margin-top:8px;"></p>
+          </div>
+
+          <div class="physical-gift-note">
+            <p style="margin-bottom: 12px;">
+              <strong>Lista de regalos:</strong> En caso de querer hacer un regalo físico, por favor comunicate con <strong>Ludmila</strong>.
+            </p>
+            <a
+              href="https://wa.me/5491126423194?text=Hola%20Ludmila%2C%20quer%C3%ADa%20consultarte%20por%20la%20lista%20de%20regalos%20para%20la%20boda%20de%20Karen%20y%20Juan."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-whatsapp"
+            >
+              Escribir a Ludmila por WhatsApp
+            </a>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 9: ESPACIO MULTIMEDIA (video_1.mp4 + 4 FOTOS)
+             =================================================================== -->
+        <section class="flow-block" id="multimedia">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2 class="section-title">Momentos Juntos</h2>
+
+          <div class="media-video-wrap">
+            <video controls playsinline preload="metadata" poster="galeria-1.jpeg">
+              <source src="video_1.mp4" type="video/mp4">
+              Tu navegador no soporta la reproducción de video.
+            </video>
+          </div>
+
+          <div class="photo-grid">
+            <div class="photo-card">
+              <img src="galeria-1.jpeg" alt="Karen y Juan 1" loading="lazy">
+            </div>
+            <div class="photo-card">
+              <img src="galeria-2.jpeg" alt="Karen y Juan 2" loading="lazy">
+            </div>
+            <div class="photo-card">
+              <img src="galeria-3.jpeg" alt="Karen y Juan 3" loading="lazy">
+            </div>
+            <div class="photo-card">
+              <img src="galeria-4.jpeg" alt="Karen y Juan 4" loading="lazy">
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             BLOQUE 10: SEGUNDO VERSÍCULO AL FINAL (CANTARES 8:7) + CORAZÓN
+             =================================================================== -->
+        <section class="flow-block" id="versiculo-final" style="padding-bottom: 12px;">
+          <p class="verse-text">
+            “Ni las muchas aguas pueden apagar el amor, ni los ríos pueden ahogarlo.”
+          </p>
+          <p class="verse-ref">Cantares 8:7</p>
+
+          <p class="script-accent" style="margin-top: 28px;">Karen &amp; Juan</p>
+
+          <div class="closing-heart" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <script>
+    /* =======================================================================
+       1. CUENTA REGRESIVA AL 6 DE FEBRERO DE 2027 - 16:00 HS (ARGENTINA)
+       ======================================================================= */
+    const weddingDate = new Date('2027-02-06T16:00:00-03:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+
+      if (distance <= 0) {
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-minutes').textContent = '00';
+        document.getElementById('cd-seconds').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /* =======================================================================
+       2. BOTÓN FLOTANTE DE MÚSICA + INTENTO AUTOMÁTICO / AL PRIMER GESTO
+       ======================================================================= */
+    const bgMusic = document.getElementById('bgMusic');
+    const musicToggle = document.getElementById('musicToggle');
+    const iconPlay = document.getElementById('iconPlay');
+    const iconPause = document.getElementById('iconPause');
+
+    let userPausedManually = false;
+    let autoPlayHandled = false;
+
+    function setMusicPlayingUI(isPlaying) {
+      if (isPlaying) {
+        musicToggle.classList.add('playing');
+        iconPlay.style.display = 'none';
+        iconPause.style.display = 'block';
+      } else {
+        musicToggle.classList.remove('playing');
+        iconPlay.style.display = 'block';
+        iconPause.style.display = 'none';
+      }
+    }
+
+    function removeUnlockListeners() {
+      document.removeEventListener('pointerdown', tryStartMusic);
+      document.removeEventListener('touchstart', tryStartMusic);
+      document.removeEventListener('scroll', tryStartMusic);
+      document.removeEventListener('wheel', tryStartMusic);
+      document.removeEventListener('keydown', tryStartMusic);
+    }
+
+    function tryStartMusic() {
+      if (autoPlayHandled || userPausedManually || !bgMusic.paused) return;
+
+      bgMusic.play().then(() => {
+        autoPlayHandled = true;
+        setMusicPlayingUI(true);
+        removeUnlockListeners();
+      }).catch(() => {
+        // Si el navegador aún bloquea la reproducción, reintenta en el próximo gesto
+      });
+    }
+
+    window.addEventListener('load', tryStartMusic);
+    document.addEventListener('pointerdown', tryStartMusic, { passive: true });
+    document.addEventListener('touchstart', tryStartMusic, { passive: true });
+    document.addEventListener('scroll', tryStartMusic, { passive: true });
+    document.addEventListener('wheel', tryStartMusic, { passive: true });
+    document.addEventListener('keydown', tryStartMusic);
+
+    musicToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (bgMusic.paused) {
+        userPausedManually = false;
+        bgMusic.play().then(() => {
+          autoPlayHandled = true;
+          removeUnlockListeners();
+          setMusicPlayingUI(true);
+        }).catch(() => {
+          alert('Verifica que el archivo MP3 esté en la misma carpeta que el HTML.');
+        });
+      } else {
+        userPausedManually = true;
+        autoPlayHandled = true;
+        removeUnlockListeners();
+        bgMusic.pause();
+        setMusicPlayingUI(false);
+      }
+    });
+
+    /* =======================================================================
+       3. COPIAR CVU (COMPATIBLE CON CELULARES)
+       ======================================================================= */
+    function fallbackCopyText(text) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.setAttribute('readonly', '');
+      textArea.style.position = 'fixed';
+      textArea.style.top = '0';
+      textArea.style.left = '0';
+      textArea.style.opacity = '0';
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      textArea.setSelectionRange(0, text.length);
+
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      }
+
+      document.body.removeChild(textArea);
+      return copied;
+    }
+
+    function copiarCVU() {
+      const cvu = document.getElementById('cvuText').textContent.trim();
+      const fb = document.getElementById('copyFeedback');
+
+      const showResult = (ok) => {
+        fb.textContent = ok
+          ? '¡CVU copiado al portapapeles!'
+          : 'No se pudo copiar automáticamente. Mantené presionado el CVU para copiarlo.';
+        setTimeout(() => { fb.textContent = ''; }, 3500);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(cvu)
+          .then(() => showResult(true))
+          .catch(() => showResult(fallbackCopyText(cvu)));
+      } else {
+        showResult(fallbackCopyText(cvu));
+      }
+    }
+
+    /* =======================================================================
+       4. ENVÍO DE CONFIRMACIÓN A GOOGLE SHEETS
+       ======================================================================= */
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwEKfp518xd6whV6JASO-jDQYtzM80vNsbyCBkdc2qUJ8i-eZGRgXTQfhkTk5lcSL3trw/exec';
+
+    const rsvpForm = document.getElementById('rsvpForm');
+    const rsvpFeedback = document.getElementById('rsvpFeedback');
+    const submitBtn = document.getElementById('submitBtn');
+
+    rsvpForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando...';
+
+      const formData = new FormData(rsvpForm);
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          body: formData
+        });
+        rsvpFeedback.textContent = '¡Gracias! Tu confirmación fue registrada correctamente.';
+        rsvpForm.reset();
+      } catch (error) {
+        rsvpFeedback.textContent = 'Hubo un problema al enviar. Por favor intenta nuevamente.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Enviar Confirmación';
+      }
+    });
+  </script>
+</body>
+</html>
